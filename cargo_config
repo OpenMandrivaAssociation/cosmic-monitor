@@ -15,9 +15,12 @@ git = "https://github.com/jackpot51/sysinfo.git"
 branch = "redox-0.39"
 replace-with = "vendored-sources"
 
-[source."git+https://github.com/pop-os/cosmic-protocols?rev=c0cff4d"]
+[source."git+https://github.com/pop-os/cosmic-protocols"]
 git = "https://github.com/pop-os/cosmic-protocols"
-rev = "c0cff4d"
+replace-with = "vendored-sources"
+
+[source."git+https://github.com/pop-os/cosmic-settings-daemon"]
+git = "https://github.com/pop-os/cosmic-settings-daemon"
 replace-with = "vendored-sources"
 
 [source."git+https://github.com/pop-os/dbus-settings-bindings"]
